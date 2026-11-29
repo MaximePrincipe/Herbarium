@@ -1,0 +1,11 @@
+{
+  "name": "NATURA CIRCA NOS",
+  "descriptor": "Herbal Atlas",
+  "base_url": "",
+  "default_lang": "ru",
+  "disclaimer": {
+    "ru": "Материалы сайта носят информационный характер и не заменяют консультацию и назначения врача. Информация используется на ваш страх и риск. Администрация сайта не несёт ответственности за последствия её применения. Не употребляйте растение, если не уверены в нём полностью.",
+    "en": "The site's materials are informational and do not replace a doctor's advice or prescriptions. Use at your own risk. The site's administration is not liable for the consequences of using this information. Do not eat a plant unless you are completely sure of it.",
+    "fr": "Les contenus du site sont fournis à titre informatif et ne remplacent ni l'avis ni les prescriptions d'un médecin. Utilisation à vos risques et périls. L'administration du site décline toute responsabilité quant aux conséquences de leur usage. Ne consommez pas une plante dont vous n'êtes pas totalement sûr."
+  }
+}
