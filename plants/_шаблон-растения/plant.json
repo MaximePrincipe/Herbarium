@@ -1,0 +1,17 @@
+{
+  "slug": "latinskoe-nazvanie-cherez-defis",
+  "latin": "Genus species",
+  "family": "",
+  "status": "draft",
+  "categories": ["edible"],
+  "hazard": "none",
+  "parts": [],
+  "names": {"ru": {"title": "", "also": []}},
+  "summary": {"ru": ""},
+  "warning": {"ru": ""},
+  "months": {"harvest": [], "flowering": [], "note": ""},
+  "images": {},
+  "sources": [],
+  "reviewed": null,
+  "editor": null
+}

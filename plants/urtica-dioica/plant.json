@@ -1,0 +1,49 @@
+{
+  "slug": "urtica-dioica",
+  "latin": "Urtica dioica",
+  "family": "Urticaceae",
+  "status": "draft",
+  "categories": ["edible", "medicinal"],
+  "hazard": "caution",
+  "parts": ["молодые побеги", "листья", "семена", "корень"],
+  "names": {
+    "ru": {"title": "Крапива двудомная", "also": ["жгучая крапива", "жигалка"]},
+    "en": {"title": "Stinging nettle", "also": ["common nettle"]},
+    "fr": {"title": "Grande ortie", "also": ["ortie dioïque"]}
+  },
+  "summary": {
+    "ru": "Многолетнее растение с жгучими волосками. Молодые побеги едят после ошпаривания или сушки, в традиции известна как весенний чай и растение для суставов."
+  },
+  "warning": {
+    "ru": "Жгучие волоски вызывают ожог кожи: собирайте в перчатках. Не собирайте у дорог и на загрязнённой почве."
+  },
+  "months": {
+    "harvest": [3, 4, 5, 6],
+    "flowering": [6, 7, 8, 9],
+    "note": "Ориентир для умеренного климата. Для Occitanie данные нужно уточнить."
+  },
+  "images": {
+    "plate-01.jpg": {
+      "alt": "Ботаническая иллюстрация крапивы двудомной: растение целиком, соцветие, цветок, лист, плоды и семя",
+      "caption": "Общий вид, соцветие, цветок, лист, плоды и семя",
+      "credit": "Создано с помощью ИИ",
+      "license": "[УКАЗАТЬ инструмент, дату и условия использования]",
+      "ai": true
+    },
+    "photo-01.jpg": {
+      "alt": "Заросли крапивы двудомной с соцветиями в природе",
+      "caption": "Крапива двудомная в природе",
+      "credit": "[УКАЗАТЬ автора]",
+      "license": "[УКАЗАТЬ лицензию]",
+      "source": "[УКАЗАТЬ ссылку на источник]"
+    }
+  },
+  "sources": [
+    {"title": "EMA/HMPC. Community herbal monograph on Urtica dioica L., Urtica urens L., folium", "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-urtica-dioica-l-urtica-urens-l-folium_en.pdf"},
+    {"title": "EMA/HMPC. Community herbal monograph on Urtica dioica L., Urtica urens L., herba", "url": "https://ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-urtica-dioica-l-urtica-urens-l-herba_en.pdf"},
+    {"title": "EMA/HMPC. European Union herbal monograph on Urtica dioica L., Urtica urens L., radix", "url": "https://www.ema.europa.eu/system/files/documents/herbal-monograph/urticae-radix-mo_en.pdf"},
+    {"title": "ANSES. Plante comestible et plante toxique : gare aux confusions", "url": "https://www.anses.fr/fr/content/plante-comestible-et-plante-toxique-gare-aux-confusions"}
+  ],
+  "reviewed": null,
+  "editor": null
+}
